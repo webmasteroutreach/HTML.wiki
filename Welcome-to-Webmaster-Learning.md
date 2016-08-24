@@ -10,6 +10,7 @@ The material should not be considered a comprehensive list of all resources avai
 
 Download a .pdf, .epub, or .mobi file from:
 https://www.gitbook.com/book/webmasters/webmaster-learning-paths/details[gitbook.com]
+
 Contribute content, suggestions, and fixes on github:
 https://github.com/webmasterlearning[github.com]
 
