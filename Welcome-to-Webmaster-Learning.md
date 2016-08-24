@@ -7,3 +7,11 @@ This is a free resource translated in many languages intended to provide emergin
 The content covers web technologies (HTML, CSS, DOM, and JavaScript) and those solutions that are directly built on top of these open technologies.
 
 The material should not be considered a comprehensive list of all resources available to a webmaster but rather a hands-on introduction to basic technologies.
+
+Download a .pdf, .epub, or .mobi file from:
+https://www.gitbook.com/book/webmasters/webmaster-learning-paths/details[gitbook.com]
+Contribute content, suggestions, and fixes on github:
+https://github.com/webmasterlearning[github.com]
+
+
+This work is licensed under a Attribution 4.0 International[creativecommons.org] License.
